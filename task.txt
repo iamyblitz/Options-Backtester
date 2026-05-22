@@ -1,0 +1,18 @@
+Entrance Exam:
+
+Part I. Options Backtester
+
+Programming language: C++ 
+
+You need to implement a first task for an options backtester based on the provided dataset and documentation:
+https://lnkd.in/dEMiTuAG
+
+Submission is via GitHub. We will also hold an oral exam where you will walk us through what you built and how you approached it.
+
+Please, submit your CV and the link on your GitHub solution here:
+https://lnkd.in/dUzBU8mG
+
+
+
+
+

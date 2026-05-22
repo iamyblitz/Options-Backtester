@@ -1,0 +1,25 @@
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Local binaries
+src/main
+options_backtester
+
+# Local editor / agent metadata
+.vscode/
+.codex/
+.agents/
+
+# Large local datasets
+XEUR-*/
+*.mbo.json
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
